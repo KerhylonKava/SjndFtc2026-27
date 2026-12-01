@@ -1,4 +1,4 @@
-/* Copyright (c) 2017 FIRST. All rights reserved.
+ /* Copyright (c) 2017 FIRST. All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without modification,
  * are permitted (subject to the limitations in the disclaimer below) provided that
@@ -53,7 +53,7 @@ import com.qualcomm.robotcore.hardware.Servo;
 
 @TeleOp(name="Tank Drive", group="Linear OpMode")
 //@Disabled
-public class TankDrive extends LinearOpMode {
+public class NOTankDrive extends LinearOpMode {
 
     // Declare OpMode members.
     private ElapsedTime runtime = new ElapsedTime();
@@ -83,7 +83,7 @@ public class TankDrive extends LinearOpMode {
         AWheel = hardwareMap.get(DcMotor.class, "AWheel");
         BWheel = hardwareMap.get(DcMotor.class, "BWheel");
         CWheel = hardwareMap.get(DcMotor.class, "CWheel");
-        DWheel = hardwareMap.get(DcMotor.class, "DWheel")
+        DWheel = hardwareMap.get(DcMotor.class, "DWheel");
         //parcelSpinner = hardwareMap.get(Servo.class, "parcel_spinner");
 
         //parcelSpinner.setPosition(parcelPosition);
