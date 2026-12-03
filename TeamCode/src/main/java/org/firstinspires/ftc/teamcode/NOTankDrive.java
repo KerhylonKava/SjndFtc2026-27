@@ -27,7 +27,7 @@
  * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
-package org.firstinspires.ftc.robotcontroller.external.samples;
+package org.firstinspires.ftc.teamcode;
 
 import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
@@ -111,10 +111,10 @@ public class NOTankDrive extends LinearOpMode {
             // Setup a variable for each drive wheel to save power level for telemetry
             double leftPower;
             double rightPower;
-            double APower;
+            double APower = 0;
             double BPower = BPowerVar;
-            double CPower;
-            double DPower;
+            double CPower = 0;
+            double DPower = 0;
 
             // Choose to drive using either Tank Mode, or POV Mode
             // Comment out the method that's not used.  The default below is POV.
@@ -160,8 +160,8 @@ public class NOTankDrive extends LinearOpMode {
             rightDrive.setPower(rightPower);
             AWheel.setPower(APower);
             BWheel.setPower(BPower);
-            CWheel.setpower(CPower);
-            DWheel.setpower(DPower);
+            CWheel.setPower(CPower);
+            DWheel.setPower(DPower);
             //parcelSpinner.setPower(parcelPower);
 
             // Show the elapsed game time and wheel power.
